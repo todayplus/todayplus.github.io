@@ -1,0 +1,120 @@
+/*
+  홈페이지에 보이는 앱 목록입니다.
+  새 앱을 올릴 때는 아래 APPS 배열에 { ... } 한 덩어리를 복사해 붙이고 내용만 바꾸면 됩니다.
+
+  cat   : 분류 id (CATEGORIES의 id 중 하나)
+  short : 맨 위 아이콘 아래에 붙는 짧은 이름 (5글자 안팎)
+  icon  : assets/icons/ 안의 아이콘 파일
+  links : 첫 번째가 큰 버튼, 나머지는 보조 버튼
+*/
+
+window.CATEGORIES = [
+  { id: "ip",   name: "특허·IP 실무", note: "특허 업무를 하며 직접 쓰려고 만든 도구와 제도 안내서" },
+  { id: "life", name: "생활·여가",   note: "연휴 계획, 기념일, 공연, 산책길, 읽을거리" }
+];
+
+window.APPS = [
+  {
+    id: "design-class-2026",
+    cat: "ip",
+    name: "디자인 물품류별 물품목록 2026",
+    short: "물품목록",
+    desc: "특허청 디자인 물품목록을 류·군·물품명으로 검색하고, 일부심사 대상인지 바로 확인합니다.",
+    tags: ["류·군·물품 검색", "즐겨찾기", "일부심사 대상 확인"],
+    icon: "assets/icons/design-class-2026.png",
+    links: [{ label: "열기", url: "https://todayplus.github.io/design-class-2026/" }]
+  },
+  {
+    id: "priority-review-guide",
+    cat: "ip",
+    name: "우선심사 신청 길라잡이",
+    short: "우선심사",
+    desc: "지식재산처 「우선심사 신청 길라잡이」(2026. 11. 1. 기준)의 절차, 요건, 증빙서류, FAQ를 휴대폰에서 찾아봅니다.",
+    tags: ["신청 절차", "증빙서류", "FAQ"],
+    icon: "assets/icons/priority-review-guide.png",
+    links: [{ label: "열기", url: "https://todayplus.github.io/priority-review-guide/" }]
+  },
+  {
+    id: "patent-trademark-design",
+    cat: "ip",
+    name: "지식재산 심사 특례제도 안내",
+    short: "심사특례",
+    desc: "특허·상표·디자인의 우선심사, 일괄심사, 비밀디자인, 일부심사등록, 신속심사를 권리별로 나누어 한 화면에서 비교합니다.",
+    tags: ["7개 제도 비교", "권리별 제도 지도"],
+    icon: "assets/icons/patent-trademark-design.png",
+    links: [{ label: "열기", url: "https://todayplus.github.io/patent-trademark-design/" }]
+  },
+  {
+    id: "Patent-Application-Strategies-for-CEOs-and-Researchers",
+    cat: "ip",
+    name: "CEO·연구자를 위한 특허출원 전략",
+    short: "출원전략",
+    desc: "지식재산처 발간 가이드의 13개 이슈를 검색하고 즐겨찾기합니다. 청구범위 작성부터 해외 특허 확보까지 다룹니다.",
+    tags: ["13개 이슈", "검색", "QR 공유"],
+    icon: "assets/icons/Patent-Application-Strategies-for-CEOs-and-Researchers.png",
+    links: [{ label: "열기", url: "https://todayplus.github.io/Patent-Application-Strategies-for-CEOs-and-Researchers/" }]
+  },
+  {
+    id: "PDF-Dual-Viewer",
+    cat: "ip",
+    name: "PDF 듀얼뷰어",
+    short: "PDF뷰어",
+    desc: "본원과 인용발명 여러 건을 나란히 띄워 놓고 하이라이트, 청구항 비교, 대비표 작성까지 하는 특허 실무용 PDF 뷰어입니다.",
+    tags: ["최대 10개 창", "대비표 엑셀 저장", "스캔 PDF OCR"],
+    icon: "assets/icons/PDF-Dual-Viewer.png",
+    links: [
+      { label: "웹에서 열기", url: "https://todayplus.github.io/PDF-Dual-Viewer/" },
+      { label: "윈도우용 내려받기", url: "https://github.com/todayplus/PDF-Dual-Viewer/releases/latest" }
+    ]
+  },
+  {
+    id: "golden-holidays",
+    cat: "life",
+    name: "황금연휴 달력 2027–2036",
+    short: "황금연휴",
+    desc: "앞으로 10년의 공휴일과, 연차 하루이틀로 만들 수 있는 긴 연휴를 찾아 줍니다. 내 연차를 어디에 쓰면 좋을지도 계산합니다.",
+    tags: ["10년 공휴일", "연차 분배 계산"],
+    icon: "assets/icons/golden-holidays.png",
+    links: [{ label: "열기", url: "https://todayplus.github.io/golden-holidays/" }]
+  },
+  {
+    id: "d-day-app",
+    cat: "life",
+    name: "디데이 달력",
+    short: "디데이",
+    desc: "남은 날, 지난 날, 기념일을 세고 공유 카드로 만들어 보낼 수 있습니다.",
+    tags: ["기념일", "공유 카드"],
+    icon: "assets/icons/d-day-app.png",
+    links: [{ label: "열기", url: "https://todayplus.github.io/d-day-app/" }]
+  },
+  {
+    id: "concert-calendar",
+    cat: "life",
+    name: "지역별 콘서트 캘린더",
+    short: "콘서트",
+    desc: "공연예술통합전산망(KOPIS) 데이터로 지역·장르별 콘서트를 공연일 또는 예매 오픈일 기준 달력으로 봅니다.",
+    tags: ["KOPIS 공공데이터", "월간·주간 보기", "관심 공연"],
+    icon: "assets/icons/concert-calendar.png",
+    links: [{ label: "열기", url: "https://todayplus.github.io/concert-calendar/" }]
+  },
+  {
+    id: "forest-trails-50",
+    cat: "life",
+    name: "명품숲길 50선",
+    short: "숲길 50",
+    desc: "산림청이 고른 명품숲길 50곳을 지역·난이도·길이로 찾고, 걸은 길은 완주 기록으로 남깁니다.",
+    tags: ["지역·난이도 검색", "완주 기록"],
+    icon: "assets/icons/forest-trails-50.png",
+    links: [{ label: "열기", url: "https://todayplus.github.io/forest-trails-50/" }]
+  },
+  {
+    id: "gracian300",
+    cat: "life",
+    name: "그라시안의 잠언 300",
+    short: "잠언 300",
+    desc: "발타사르 그라시안의 『신탁과 처세술』(1647)에 실린 잠언 300개를 해설과 오늘의 예시로 읽습니다.",
+    tags: ["잠언 300개", "해설과 예시"],
+    icon: "assets/icons/gracian300.png",
+    links: [{ label: "열기", url: "https://todayplus.github.io/gracian300/" }]
+  }
+];
