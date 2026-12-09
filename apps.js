@@ -6,6 +6,7 @@
   short : 맨 위 아이콘 아래에 붙는 짧은 이름 (5글자 안팎)
   icon  : assets/icons/ 안의 아이콘 파일
   links : 첫 번째가 큰 버튼, 나머지는 보조 버튼
+  ext   : 크롬·웨일 확장앱 zip (있으면 '확장앱 받기' 버튼과 extensions.html 목록에 나옴)
 */
 
 window.CATEGORIES = [
@@ -22,6 +23,13 @@ window.APPS = [
     desc: "특허청 디자인 물품목록을 류·군·물품명으로 검색하고, 일부심사 대상인지 바로 확인합니다.",
     tags: ["류·군·물품 검색", "즐겨찾기", "일부심사 대상 확인"],
     icon: "assets/icons/design-class-2026.png",
+    ext: {
+      note: "주소창에 dc + 스페이스로 바로 검색하고, 글자를 드래그해 오른쪽 클릭으로도 찾습니다.",
+      files: [
+        { label: "크롬용", url: "https://todayplus.github.io/design-class-2026/extension/dist/design-class-2026-chrome-v1.1.0.zip" },
+        { label: "웨일용", url: "https://todayplus.github.io/design-class-2026/extension/dist/design-class-2026-whale-v1.1.0.zip" }
+      ]
+    },
     links: [{ label: "열기", url: "https://todayplus.github.io/design-class-2026/" }]
   },
   {
@@ -32,6 +40,13 @@ window.APPS = [
     desc: "지식재산처 「우선심사 신청 길라잡이」(2026. 11. 1. 기준)의 절차, 요건, 증빙서류, FAQ를 휴대폰에서 찾아봅니다.",
     tags: ["신청 절차", "증빙서류", "FAQ"],
     icon: "assets/icons/priority-review-guide.png",
+    ext: {
+      note: "웹사이트를 브라우저 옆에 띄우는 방식이라 인터넷 연결이 필요합니다. 크롬은 오른쪽 사이드 패널로 열립니다.",
+      files: [
+        { label: "크롬용", url: "https://todayplus.github.io/priority-review-guide/downloads/priority-review-guide-chrome-extension-1.0.0.zip" },
+        { label: "웨일용", url: "https://todayplus.github.io/priority-review-guide/downloads/priority-review-guide-whale-extension-1.0.0.zip" }
+      ]
+    },
     links: [{ label: "열기", url: "https://todayplus.github.io/priority-review-guide/" }]
   },
   {
@@ -42,6 +57,11 @@ window.APPS = [
     desc: "특허·상표·디자인의 우선심사, 일괄심사, 비밀디자인, 일부심사등록, 신속심사를 권리별로 나누어 한 화면에서 비교합니다.",
     tags: ["7개 제도 비교", "권리별 제도 지도"],
     icon: "assets/icons/patent-trademark-design.png",
+    ext: {
+      files: [
+        { label: "크롬·웨일 공용", url: "https://todayplus.github.io/patent-trademark-design/extension/dist/patent-trademark-design-chrome-whale-v1.0.0.zip" }
+      ]
+    },
     links: [{ label: "열기", url: "https://todayplus.github.io/patent-trademark-design/" }]
   },
   {
@@ -52,6 +72,11 @@ window.APPS = [
     desc: "지식재산처 발간 가이드의 13개 이슈를 검색하고 즐겨찾기합니다. 청구범위 작성부터 해외 특허 확보까지 다룹니다.",
     tags: ["13개 이슈", "검색", "QR 공유"],
     icon: "assets/icons/Patent-Application-Strategies-for-CEOs-and-Researchers.png",
+    ext: {
+      files: [
+        { label: "크롬·웨일 공용", url: "https://todayplus.github.io/Patent-Application-Strategies-for-CEOs-and-Researchers/extension/dist/patent-application-strategies-chrome-whale-v1.0.0.zip" }
+      ]
+    },
     links: [{ label: "열기", url: "https://todayplus.github.io/Patent-Application-Strategies-for-CEOs-and-Researchers/" }]
   },
   {
@@ -75,6 +100,13 @@ window.APPS = [
     desc: "앞으로 10년의 공휴일과, 연차 하루이틀로 만들 수 있는 긴 연휴를 찾아 줍니다. 내 연차를 어디에 쓰면 좋을지도 계산합니다.",
     tags: ["10년 공휴일", "연차 분배 계산"],
     icon: "assets/icons/golden-holidays.png",
+    ext: {
+      note: "크롬용은 오른쪽 사이드 패널에도 띄울 수 있습니다.",
+      files: [
+        { label: "크롬용", url: "https://todayplus.github.io/golden-holidays/extension/dist/golden-holidays-chrome-1.0.1.zip" },
+        { label: "웨일용", url: "https://todayplus.github.io/golden-holidays/extension/dist/golden-holidays-whale-1.0.1.zip" }
+      ]
+    },
     links: [{ label: "열기", url: "https://todayplus.github.io/golden-holidays/" }]
   },
   {
@@ -85,6 +117,11 @@ window.APPS = [
     desc: "남은 날, 지난 날, 기념일을 세고 공유 카드로 만들어 보낼 수 있습니다.",
     tags: ["기념일", "공유 카드"],
     icon: "assets/icons/d-day-app.png",
+    ext: {
+      files: [
+        { label: "크롬·웨일 공용", url: "https://todayplus.github.io/d-day-app/extension/dist/d-day-app-chrome-whale-v1.0.0.zip" }
+      ]
+    },
     links: [{ label: "열기", url: "https://todayplus.github.io/d-day-app/" }]
   },
   {
@@ -95,6 +132,12 @@ window.APPS = [
     desc: "공연예술통합전산망(KOPIS) 데이터로 지역·장르별 콘서트를 공연일 또는 예매 오픈일 기준 달력으로 봅니다.",
     tags: ["KOPIS 공공데이터", "월간·주간 보기", "관심 공연"],
     icon: "assets/icons/concert-calendar.png",
+    ext: {
+      note: "인터넷에 연결되어 있으면 최신 공연 데이터를 받아 옵니다.",
+      files: [
+        { label: "크롬·웨일 공용", url: "https://todayplus.github.io/concert-calendar/extension/dist/concert-calendar-chrome-whale-v1.0.0.zip" }
+      ]
+    },
     links: [{ label: "열기", url: "https://todayplus.github.io/concert-calendar/" }]
   },
   {
@@ -105,6 +148,11 @@ window.APPS = [
     desc: "산림청이 고른 명품숲길 50곳을 지역·난이도·길이로 찾고, 걸은 길은 완주 기록으로 남깁니다.",
     tags: ["지역·난이도 검색", "완주 기록"],
     icon: "assets/icons/forest-trails-50.png",
+    ext: {
+      files: [
+        { label: "크롬·웨일 공용", url: "https://todayplus.github.io/forest-trails-50/extension/dist/forest-trails-50-chrome-whale-v1.0.0.zip" }
+      ]
+    },
     links: [{ label: "열기", url: "https://todayplus.github.io/forest-trails-50/" }]
   },
   {
@@ -115,6 +163,11 @@ window.APPS = [
     desc: "발타사르 그라시안의 『신탁과 처세술』(1647)에 실린 잠언 300개를 해설과 오늘의 예시로 읽습니다.",
     tags: ["잠언 300개", "해설과 예시"],
     icon: "assets/icons/gracian300.png",
+    ext: {
+      files: [
+        { label: "크롬·웨일 공용", url: "https://todayplus.github.io/gracian300/extension/dist/gracian300-chrome-whale-v1.0.0.zip" }
+      ]
+    },
     links: [{ label: "열기", url: "https://todayplus.github.io/gracian300/" }]
   }
 ];
