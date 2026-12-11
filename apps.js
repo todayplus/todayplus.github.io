@@ -20,14 +20,14 @@ window.APPS = [
     cat: "ip",
     name: "디자인 물품류별 물품목록 2026",
     short: "물품목록",
-    desc: "특허청 디자인 물품목록을 류·군·물품명으로 검색하고, 일부심사 대상인지 바로 확인합니다.",
+    desc: "지식재산처 디자인 물품목록을 류·군·물품명으로 검색하고, 일부심사 대상인지 바로 확인합니다.",
     tags: ["류·군·물품 검색", "즐겨찾기", "일부심사 대상 확인"],
     icon: "assets/icons/design-class-2026.png",
     ext: {
       note: "주소창에 dc + 스페이스로 바로 검색하고, 글자를 드래그해 오른쪽 클릭으로도 찾습니다.",
       files: [
-        { label: "크롬용", url: "https://todayplus.github.io/design-class-2026/extension/dist/design-class-2026-chrome-v1.1.0.zip" },
-        { label: "웨일용", url: "https://todayplus.github.io/design-class-2026/extension/dist/design-class-2026-whale-v1.1.0.zip" }
+        { label: "크롬용", url: "https://todayplus.github.io/design-class-2026/extension/dist/design-class-2026-chrome-v1.2.0.zip" },
+        { label: "웨일용", url: "https://todayplus.github.io/design-class-2026/extension/dist/design-class-2026-whale-v1.2.0.zip" }
       ]
     },
     links: [{ label: "열기", url: "https://todayplus.github.io/design-class-2026/" }]
