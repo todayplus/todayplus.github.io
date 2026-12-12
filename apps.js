@@ -103,8 +103,8 @@ window.APPS = [
     ext: {
       note: "크롬용은 오른쪽 사이드 패널에도 띄울 수 있습니다.",
       files: [
-        { label: "크롬용", url: "https://todayplus.github.io/golden-holidays/extension/dist/golden-holidays-chrome-1.0.1.zip" },
-        { label: "웨일용", url: "https://todayplus.github.io/golden-holidays/extension/dist/golden-holidays-whale-1.0.1.zip" }
+        { label: "크롬용", url: "https://todayplus.github.io/golden-holidays/extension/dist/golden-holidays-chrome-1.0.2.zip" },
+        { label: "웨일용", url: "https://todayplus.github.io/golden-holidays/extension/dist/golden-holidays-whale-1.0.2.zip" }
       ]
     },
     links: [{ label: "열기", url: "https://todayplus.github.io/golden-holidays/" }]
