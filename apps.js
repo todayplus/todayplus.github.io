@@ -129,7 +129,7 @@ window.APPS = [
     cat: "life",
     name: "지역별 콘서트 캘린더",
     short: "콘서트",
-    desc: "공연예술통합전산망(KOPIS) 데이터로 지역·장르별 콘서트를 공연일 또는 예매 오픈일 기준 달력으로 봅니다.",
+    desc: "공연예술통합전산망(KOPIS) 데이터로 지역·장르별 콘서트를 공연일 기준 달력으로 봅니다.",
     tags: ["KOPIS 공공데이터", "월간·주간 보기", "관심 공연"],
     icon: "assets/icons/concert-calendar.png",
     ext: {
