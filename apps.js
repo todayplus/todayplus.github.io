@@ -26,8 +26,8 @@ window.APPS = [
     ext: {
       note: "주소창에 dc + 스페이스로 바로 검색하고, 글자를 드래그해 오른쪽 클릭으로도 찾습니다.",
       files: [
-        { label: "크롬용", url: "https://todayplus.github.io/design-class-2026/extension/dist/design-class-2026-chrome-v1.4.2.zip" },
-        { label: "웨일용", url: "https://todayplus.github.io/design-class-2026/extension/dist/design-class-2026-whale-v1.4.2.zip" }
+        { label: "크롬용", url: "https://todayplus.github.io/design-class-2026/extension/dist/design-class-2026-chrome.zip" },
+        { label: "웨일용", url: "https://todayplus.github.io/design-class-2026/extension/dist/design-class-2026-whale.zip" }
       ]
     },
     links: [{ label: "열기", url: "https://todayplus.github.io/design-class-2026/" }]
@@ -43,8 +43,8 @@ window.APPS = [
     ext: {
       note: "웹사이트를 브라우저 옆에 띄우는 방식이라 인터넷 연결이 필요합니다. 크롬은 오른쪽 사이드 패널로 열립니다.",
       files: [
-        { label: "크롬용", url: "https://todayplus.github.io/priority-review-guide/downloads/priority-review-guide-chrome-extension-1.0.0.zip" },
-        { label: "웨일용", url: "https://todayplus.github.io/priority-review-guide/downloads/priority-review-guide-whale-extension-1.0.0.zip" }
+        { label: "크롬용", url: "https://todayplus.github.io/priority-review-guide/downloads/priority-review-guide-chrome-extension.zip" },
+        { label: "웨일용", url: "https://todayplus.github.io/priority-review-guide/downloads/priority-review-guide-whale-extension.zip" }
       ]
     },
     links: [{ label: "열기", url: "https://todayplus.github.io/priority-review-guide/" }]
@@ -59,7 +59,7 @@ window.APPS = [
     icon: "assets/icons/patent-trademark-design.png",
     ext: {
       files: [
-        { label: "크롬·웨일 공용", url: "https://todayplus.github.io/patent-trademark-design/extension/dist/patent-trademark-design-chrome-whale-v1.0.0.zip" }
+        { label: "크롬·웨일 공용", url: "https://todayplus.github.io/patent-trademark-design/extension/dist/patent-trademark-design-chrome-whale.zip" }
       ]
     },
     links: [{ label: "열기", url: "https://todayplus.github.io/patent-trademark-design/" }]
@@ -74,7 +74,7 @@ window.APPS = [
     icon: "assets/icons/Patent-Application-Strategies-for-CEOs-and-Researchers.png",
     ext: {
       files: [
-        { label: "크롬·웨일 공용", url: "https://todayplus.github.io/Patent-Application-Strategies-for-CEOs-and-Researchers/extension/dist/patent-application-strategies-chrome-whale-v1.0.0.zip" }
+        { label: "크롬·웨일 공용", url: "https://todayplus.github.io/Patent-Application-Strategies-for-CEOs-and-Researchers/extension/dist/patent-application-strategies-chrome-whale.zip" }
       ]
     },
     links: [{ label: "열기", url: "https://todayplus.github.io/Patent-Application-Strategies-for-CEOs-and-Researchers/" }]
@@ -103,8 +103,8 @@ window.APPS = [
     ext: {
       note: "크롬용은 오른쪽 사이드 패널에도 띄울 수 있습니다.",
       files: [
-        { label: "크롬용", url: "https://todayplus.github.io/golden-holidays/extension/dist/golden-holidays-chrome-1.0.2.zip" },
-        { label: "웨일용", url: "https://todayplus.github.io/golden-holidays/extension/dist/golden-holidays-whale-1.0.2.zip" }
+        { label: "크롬용", url: "https://todayplus.github.io/golden-holidays/extension/dist/golden-holidays-chrome.zip" },
+        { label: "웨일용", url: "https://todayplus.github.io/golden-holidays/extension/dist/golden-holidays-whale.zip" }
       ]
     },
     links: [{ label: "열기", url: "https://todayplus.github.io/golden-holidays/" }]
@@ -119,7 +119,7 @@ window.APPS = [
     icon: "assets/icons/d-day-app.png",
     ext: {
       files: [
-        { label: "크롬·웨일 공용", url: "https://todayplus.github.io/d-day-app/extension/dist/d-day-app-chrome-whale-v1.0.0.zip" }
+        { label: "크롬·웨일 공용", url: "https://todayplus.github.io/d-day-app/extension/dist/d-day-app-chrome-whale.zip" }
       ]
     },
     links: [{ label: "열기", url: "https://todayplus.github.io/d-day-app/" }]
@@ -135,7 +135,7 @@ window.APPS = [
     ext: {
       note: "인터넷에 연결되어 있으면 최신 공연 데이터를 받아 옵니다.",
       files: [
-        { label: "크롬·웨일 공용", url: "https://todayplus.github.io/concert-calendar/extension/dist/concert-calendar-chrome-whale-v1.0.0.zip" }
+        { label: "크롬·웨일 공용", url: "https://todayplus.github.io/concert-calendar/extension/dist/concert-calendar-chrome-whale.zip" }
       ]
     },
     links: [{ label: "열기", url: "https://todayplus.github.io/concert-calendar/" }]
@@ -150,7 +150,7 @@ window.APPS = [
     icon: "assets/icons/forest-trails-50.png",
     ext: {
       files: [
-        { label: "크롬·웨일 공용", url: "https://todayplus.github.io/forest-trails-50/extension/dist/forest-trails-50-chrome-whale-v1.0.0.zip" }
+        { label: "크롬·웨일 공용", url: "https://todayplus.github.io/forest-trails-50/extension/dist/forest-trails-50-chrome-whale.zip" }
       ]
     },
     links: [{ label: "열기", url: "https://todayplus.github.io/forest-trails-50/" }]
@@ -165,7 +165,7 @@ window.APPS = [
     icon: "assets/icons/gracian300.png",
     ext: {
       files: [
-        { label: "크롬·웨일 공용", url: "https://todayplus.github.io/gracian300/extension/dist/gracian300-chrome-whale-v1.0.0.zip" }
+        { label: "크롬·웨일 공용", url: "https://todayplus.github.io/gracian300/extension/dist/gracian300-chrome-whale.zip" }
       ]
     },
     links: [{ label: "열기", url: "https://todayplus.github.io/gracian300/" }]
