@@ -97,11 +97,11 @@ window.APPS = [
     cat: "ip",
     name: "아이디어노트",
     short: "아이디어",
-    desc: "떠오른 특허·앱·사업 아이디어를 적어 두면 내 구글 드라이브에 하나씩 .md 파일로 저장되고, 상태별 보드와 주별 추이로 관리합니다. PC 폴더에서도 그대로 열립니다.",
-    tags: ["구글 드라이브 저장", "상태별 보드", "PC·확장앱 연동"],
+    desc: "떠오른 특허·앱·사업 아이디어를 구글 드라이브에 저장하고 점수로 우선순위를 나눕니다. KIPRIS 바로 검색, 아이디어 설명서 내보내기, 연결 지도도 됩니다.",
+    tags: ["우선순위 2×2", "KIPRIS 바로가기", "구글 드라이브 저장"],
     icon: "assets/icons/idea-note.png",
     ext: {
-      note: "주소창 옆 아이콘이나 Alt+Shift+M으로 빠른 메모를 열고, 글·링크·페이지를 오른쪽 클릭으로 저장합니다. 크롬용은 오른쪽 사이드 패널에도 띄울 수 있습니다.",
+      note: "주소창 옆 아이콘이나 Alt+Shift+M으로 빠른 메모를 열고, 글·링크·페이지를 오른쪽 클릭으로 저장합니다. 재검토 날짜가 되면 하루 한 번 알려 줍니다. 크롬용은 오른쪽 사이드 패널에도 띄울 수 있습니다.",
       files: [
         { label: "크롬용", url: "https://todayplus.github.io/idea-note/extension/dist/idea-note-chrome.zip" },
         { label: "웨일용", url: "https://todayplus.github.io/idea-note/extension/dist/idea-note-whale.zip" }
