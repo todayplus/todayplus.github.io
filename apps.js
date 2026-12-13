@@ -11,7 +11,7 @@
 
 window.CATEGORIES = [
   { id: "ip",   name: "특허·IP 실무", note: "특허 업무를 하며 직접 쓰려고 만든 도구와 제도 안내서" },
-  { id: "life", name: "생활·여가",   note: "연휴 계획, 기념일, 공연, 산책길과 트레킹 기록, 읽을거리" }
+  { id: "life", name: "생활·여가",   note: "연휴 계획, 기념일, 공연, 산책길과 트레킹 기록, 맛집, 읽을거리" }
 ];
 
 window.APPS = [
@@ -181,6 +181,22 @@ window.APPS = [
     tags: ["GPS 경로 기록", "블로그 글 자동 작성", "코스·일몰 알림"],
     icon: "assets/icons/trek-recorder.png",
     links: [{ label: "열기", url: "https://todayplus.github.io/trek-recorder/" }]
+  },
+  {
+    id: "lifemaster-map",
+    cat: "life",
+    name: "생활의 달인 맛집 지도",
+    short: "달인맛집",
+    desc: "SBS 생활의 달인 2025~2026년 방송에 나온 식당·빵집 345곳을 지도에서 찾고, 빵의 전쟁 대결과 회차별 가게를 모아 봅니다. 가본 곳·별점·메모를 남길 수 있습니다.",
+    tags: ["지도·내 주변", "빵의 전쟁", "회차별 보기", "방문 기록"],
+    icon: "assets/icons/lifemaster-map.png",
+    ext: {
+      note: "아이콘을 누르면 맛집 지도를 새 탭으로 엽니다.",
+      files: [
+        { label: "크롬·웨일 공용", url: "https://todayplus.github.io/lifemaster-map/extension/dist/lifemaster-map-chrome-whale.zip" }
+      ]
+    },
+    links: [{ label: "열기", url: "https://todayplus.github.io/lifemaster-map/" }]
   },
   {
     id: "gracian300",
