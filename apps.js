@@ -11,7 +11,7 @@
 
 window.CATEGORIES = [
   { id: "ip",   name: "특허·IP 실무", note: "특허 업무를 하며 직접 쓰려고 만든 도구와 제도 안내서" },
-  { id: "life", name: "생활·여가",   note: "연휴 계획, 기념일, 공연, 산책길, 읽을거리" }
+  { id: "life", name: "생활·여가",   note: "연휴 계획, 기념일, 공연, 산책길과 트레킹 기록, 읽을거리" }
 ];
 
 window.APPS = [
@@ -171,6 +171,16 @@ window.APPS = [
       ]
     },
     links: [{ label: "열기", url: "https://todayplus.github.io/forest-trails-50/" }]
+  },
+  {
+    id: "trek-recorder",
+    cat: "life",
+    name: "트레킹 기록기",
+    short: "트레킹",
+    desc: "걷는 동안 GPS 경로와 사진·메모를 남기고, 끝나면 사진이 들어간 블로그 글을 만들어 줍니다. 코스 이탈·일몰 알림과 국가지점번호 긴급 위치도 알려 줍니다.",
+    tags: ["GPS 경로 기록", "블로그 글 자동 작성", "코스·일몰 알림"],
+    icon: "assets/icons/trek-recorder.png",
+    links: [{ label: "열기", url: "https://todayplus.github.io/trek-recorder/" }]
   },
   {
     id: "gracian300",
