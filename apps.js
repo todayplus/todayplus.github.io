@@ -11,7 +11,8 @@
 
 window.CATEGORIES = [
   { id: "ip",   name: "특허·IP 실무", note: "특허 업무를 하며 직접 쓰려고 만든 도구와 제도 안내서" },
-  { id: "life", name: "생활·여가",   note: "연휴 계획, 기념일, 공연, 산책길과 트레킹 기록, 맛집, 읽을거리" }
+  { id: "life", name: "생활·여가",   note: "연휴 계획, 기념일, 공연, 산책길과 트레킹 기록, 맛집, 읽을거리" },
+  { id: "pc",   name: "PC 프로그램", note: "윈도우에 내려받아 쓰는 프로그램. 설치 없이 압축만 풀면 됩니다" }
 ];
 
 window.APPS = [
@@ -229,5 +230,18 @@ window.APPS = [
       ]
     },
     links: [{ label: "열기", url: "https://todayplus.github.io/gracian300/" }]
+  },
+  {
+    id: "DeskFolder",
+    cat: "pc",
+    name: "바탕화면 폴더",
+    short: "바탕폴더",
+    desc: "바탕화면의 바로가기 아이콘을 갤럭시 폴더처럼 묶어 둡니다. 폴더 안 아이콘을 더블클릭해 실행하고, 폴더 크기를 늘리거나 줄이며, 작은 폴더 아이콘으로 접어 둘 수 있습니다. 윈도우 10·11용.",
+    tags: ["끌어다 넣기·더블클릭 실행", "갤럭시식 접기·펼치기", "자주 쓰는 순 정렬", "백업·다른 PC로 옮기기"],
+    icon: "assets/icons/DeskFolder.png",
+    links: [
+      { label: "윈도우용 내려받기", url: "https://github.com/todayplus/DeskFolder/releases/latest/download/DeskFolder.zip" },
+      { label: "자세히 보기", url: "https://github.com/todayplus/DeskFolder" }
+    ]
   }
 ];
