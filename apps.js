@@ -110,6 +110,23 @@ window.APPS = [
     links: [{ label: "열기", url: "https://todayplus.github.io/idea-note/" }]
   },
   {
+    id: "webslide",
+    cat: "ip",
+    name: "웹슬라이드",
+    short: "슬라이드",
+    desc: "파워포인트처럼 슬라이드를 만들고 발표합니다. 발표자 보기(노트·다음 슬라이드·타이머)와 펜·레이저로 미팅을 진행하고, PDF·A4 유인물로 내보냅니다.",
+    tags: ["발표자 보기", "PDF·유인물 내보내기", "자동저장·버전 기록"],
+    icon: "assets/icons/webslide.png",
+    ext: {
+      note: "아이콘을 누르면 웹슬라이드를 새 탭으로 엽니다. 확장앱과 웹앱은 저장 공간이 따로라, 자료를 옮길 때는 파일(.json)로 저장해 엽니다.",
+      files: [
+        { label: "크롬용", url: "https://todayplus.github.io/webslide/extension/dist/webslide-chrome.zip" },
+        { label: "웨일용", url: "https://todayplus.github.io/webslide/extension/dist/webslide-whale.zip" }
+      ]
+    },
+    links: [{ label: "열기", url: "https://todayplus.github.io/webslide/" }]
+  },
+  {
     id: "golden-holidays",
     cat: "life",
     name: "황금연휴 달력 2027–2036",
