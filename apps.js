@@ -128,6 +128,19 @@ window.APPS = [
     links: [{ label: "열기", url: "https://todayplus.github.io/webslide/" }]
   },
   {
+    id: "OfficeLite",
+    cat: "ip",
+    name: "오피스 라이트",
+    short: "오피스",
+    desc: "워드(.docx)·엑셀(.xlsx)·파워포인트(.pptx) 파일을 열고 고치고 저장하는 가벼운 사무용 앱입니다. 업무 서식, 문서 비교(변경 추적 저장), 엑셀 함수·차트, 슬라이드 쇼, PDF 저장까지 됩니다.",
+    tags: ["워드·엑셀·PPT 편집", "문서 비교", "업무 서식 11종", "탭을 새 창으로 꺼내기"],
+    icon: "assets/icons/OfficeLite.png",
+    links: [
+      { label: "웹에서 열기", url: "https://todayplus.github.io/OfficeLite/" },
+      { label: "윈도우용 내려받기", url: "https://github.com/todayplus/OfficeLite/releases/latest" }
+    ]
+  },
+  {
     id: "golden-holidays",
     cat: "life",
     name: "황금연휴 달력 2027–2036",
