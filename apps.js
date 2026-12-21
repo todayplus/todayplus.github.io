@@ -254,6 +254,7 @@ window.APPS = [
     icon: "assets/icons/DeskFolder.png",
     links: [
       { label: "윈도우용 내려받기", url: "https://github.com/todayplus/DeskFolder/releases/latest/download/DeskFolder.zip" },
+      { label: "영상 보기", url: "https://youtube.com/shorts/e7SYT1z9nAg" },
       { label: "자세히 보기", url: "https://github.com/todayplus/DeskFolder" }
     ]
   }
