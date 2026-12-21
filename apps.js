@@ -90,7 +90,8 @@ window.APPS = [
     icon: "assets/icons/PDF-Dual-Viewer.png",
     links: [
       { label: "웹에서 열기", url: "https://todayplus.github.io/PDF-Dual-Viewer/" },
-      { label: "윈도우용 내려받기", url: "https://github.com/todayplus/PDF-Dual-Viewer/releases/latest" }
+      { label: "윈도우용 내려받기", url: "https://github.com/todayplus/PDF-Dual-Viewer/releases/latest" },
+      { label: "영상 보기", url: "https://youtube.com/shorts/V_T-WWQ315o" }
     ]
   },
   {
