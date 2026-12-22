@@ -195,7 +195,7 @@ window.APPS = [
     name: "명품숲길 50선",
     short: "숲길 50",
     desc: "산림청이 고른 명품숲길 50곳을 지역·난이도·길이로 찾고, 걸은 길은 완주 기록으로 남깁니다.",
-    tags: ["지역·난이도 검색", "완주 기록"],
+    tags: ["지역·난이도 검색", "완주 기록", "트레킹 기록기 연동"],
     icon: "assets/icons/forest-trails-50.png",
     ext: {
       files: [
@@ -257,6 +257,19 @@ window.APPS = [
       { label: "윈도우용 내려받기", url: "https://github.com/todayplus/DeskFolder/releases/latest/download/DeskFolder.zip" },
       { label: "영상 보기", url: "https://youtube.com/shorts/e7SYT1z9nAg" },
       { label: "자세히 보기", url: "https://github.com/todayplus/DeskFolder" }
+    ]
+  },
+  {
+    id: "QuadPane",
+    cat: "pc",
+    name: "4분할 탐색기",
+    short: "탐색기",
+    desc: "파일 탐색기 창을 최대 4개로 나누고, 창마다 탭으로 여러 폴더를 엽니다. 탭마다 오른쪽에 미리보기 창이 붙어 한글·워드·PDF·파워포인트·메일(eml)을 열지 않고 확인합니다. 윈도우 10·11용.",
+    tags: ["4분할 창·창마다 탭", "한글·PPT·메일 미리보기", "메일 PDF·첨부 저장", "폴더 비교·이름 일괄 바꾸기"],
+    icon: "assets/icons/QuadPane.png",
+    links: [
+      { label: "윈도우용 내려받기", url: "https://github.com/todayplus/QuadPane/releases/latest/download/QuadPane.zip" },
+      { label: "자세히 보기", url: "https://github.com/todayplus/QuadPane" }
     ]
   }
 ];
