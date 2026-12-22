@@ -268,7 +268,7 @@ window.APPS = [
     tags: ["4분할 창·창마다 탭", "한글·PPT·메일 미리보기", "메일 PDF·첨부 저장", "폴더 비교·이름 일괄 바꾸기", "자동 업데이트"],
     icon: "assets/icons/QuadPane.png",
     links: [
-      { label: "설치판 내려받기", url: "https://github.com/todayplus/QuadPane/releases/download/v1.4.0/QuadPane_Setup_v1.4.0.zip" },
+      { label: "설치판 내려받기", url: "https://github.com/todayplus/QuadPane/releases/latest/download/QuadPane_Setup.zip" },
       { label: "압축판 내려받기", url: "https://github.com/todayplus/QuadPane/releases/latest/download/QuadPane.zip" },
       { label: "자세히 보기", url: "https://github.com/todayplus/QuadPane" }
     ]
