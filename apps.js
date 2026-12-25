@@ -142,6 +142,26 @@ window.APPS = [
     ]
   },
   {
+    id: "json-editor",
+    cat: "ip",
+    name: "JSON 편집기",
+    short: "JSON",
+    desc: "JSON 파일을 트리·표·텍스트로 열어 고칩니다. 깨진 파일 자동 복구, 두 파일 비교, 규칙에 어긋난 칸 찾기, 여러 파일 합치기와 일괄 변환이 되고, 100MB가 넘는 파일도 열어 봅니다.",
+    tags: ["표로 고치기·검색식", "자동 복구", "비교·합치기", "엑셀 CSV 변환", "공개 전 개인정보 점검"],
+    icon: "assets/icons/json-editor.png",
+    ext: {
+      note: "JSON 주소를 보다가 아이콘을 누르면 편집기로 열립니다. 글자를 선택하거나 링크를 오른쪽 클릭해서도 엽니다.",
+      files: [
+        { label: "크롬용", url: "https://todayplus.github.io/json-editor/extension/dist/json-editor-chrome.zip" },
+        { label: "웨일용", url: "https://todayplus.github.io/json-editor/extension/dist/json-editor-whale.zip" }
+      ]
+    },
+    links: [
+      { label: "열기", url: "https://todayplus.github.io/json-editor/" },
+      { label: "PC용 파일 받기", url: "https://todayplus.github.io/json-editor/download/json-editor-pc.zip" }
+    ]
+  },
+  {
     id: "golden-holidays",
     cat: "life",
     name: "황금연휴 달력 2027–2036",
