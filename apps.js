@@ -261,7 +261,10 @@ window.APPS = [
     desc: "계란·라면·고구마·감자·옥수수를 고르면 익힘 정도에 맞는 시간을 맞춰 주고, 삶는 방법과 라면 레시피를 함께 보여 줍니다. 여러 음식을 같은 시각에 끝내는 동시 완성, 내 레시피 저장, 음성 명령도 됩니다.",
     tags: ["익힘별 요리 타이머", "라면 물 양·레시피", "동시 완성", "음성 명령", "인터벌·스톱워치"],
     icon: "assets/icons/bogle-timer.png",
-    links: [{ label: "열기", url: "https://todayplus.github.io/bogle-timer/" }]
+    links: [
+      { label: "열기", url: "https://todayplus.github.io/bogle-timer/" },
+      { label: "안드로이드 앱 받기", url: "https://github.com/todayplus/bogle-timer/releases/download/android/bogle-timer.apk" }
+    ]
   },
   {
     id: "gracian300",
